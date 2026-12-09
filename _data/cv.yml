@@ -1,189 +1,159 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
+  name: Tieu-Phuong Nguyen
+  headline: Cybersecurity Researcher and Analyst
+  email: tieuphuongnguyen01631@gmail.com
+  phone: "+84-967-076-117"
+  location: Hanoi, Vietnam
+  website: https://tieuphuong.com
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
+      username: tiuphun
     - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: tieuphuong
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: Hanoi University of Science and Technology (HUST)
+        area: Information Technology — Global Information and Communication Technology (Global ICT)
+        degree: Bachelor of Engineering
+        start_date: "2021-09"
+        end_date: "2026-08"
+        location: Hanoi, Vietnam
         highlights:
-          - Description 1.
-          - Description 2.
+          - "CGPA: 3.44/4.00."
+          - "Relevant coursework: Information Security, Computer Networks, Computer Architecture, Embedded Systems, Operating Systems, and Databases."
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: Southern Federal University (formerly Rostov State University)
+        area: Exchange studies
+        degree: Exchange Student
+        start_date: "2025-02"
+        end_date: "2025-06"
+        location: Rostov-on-Don, Russia
         highlights:
-          - Description 1.
-          - Description 2.
+          - "GPA: 4.0/4.0; completed 15 ECTS."
+          - "Coursework: Mathematical Modelling in Finance, Mathematical Models of Processes and Systems, and Modern Optimization Methods."
 
-    Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+    Research & Publications:
+      - name: "Vietnam's AS-Level Internet Topology: A BGP Analysis of Interconnection and VNIX's Role"
+        date: "Accepted, 2026"
+        summary: "First-author paper with Dieu Linh Truong, accepted at the 15th International Symposium on Information and Communication Technology (SOICT 2026), Springer Nature."
+
+      - name: "Taiwan's Digital Sovereignty: Charting the Physical and Logical Foundations of its Cyberspace — A Foundational Study of Taiwan's Critical Internet Infrastructure"
+        start_date: "2025-08"
+        end_date: "2025-11"
+        location: Computer Information Security Laboratory (CISLab), National Chung Cheng University, Chiayi, Taiwan
+        summary: "Visiting research assistant through the Taiwan Education Experience Program (TEEP); a foundational study of Taiwan's critical Internet infrastructure."
         highlights:
-          - Relativity
-          - Description 2.
+          - "Examined submarine cable landing dependencies, Internet Exchange Points (IXPs), and Autonomous System (AS) routing paths to assess backbone resilience."
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+    Work Experience:
+      - company: Group-IB
+        position: CERT Analyst
+        start_date: "2026-07"
+        end_date: present
+        location: Hanoi, Vietnam
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Execute takedowns of malicious domains and fraudulent content to mitigate impersonation risks for banks and businesses across APAC."
+          - "Analyze digital threat intelligence and help strengthen client resilience to emerging threats."
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - company: Deloitte
+        position: IT Auditor
+        start_date: "2026-04"
+        end_date: "2026-06"
+        location: Hanoi, Vietnam
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - "Assessed IT General Controls and General Technology and Application Controls across client environments."
+          - "Advised banking clients on application development, privacy policies, and compliance with Vietnam's Law 91 and Decree 356."
+          - "Recognized as Deloitte Southeast Asia Amplify Intern of the Week."
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - company: Centre-Invest Bank
+        position: Intern
+        start_date: "2025-02"
+        end_date: "2025-06"
+        location: Rostov-on-Don, Russia
+        highlights:
+          - "Completed weekly DevOps and Kotlin development training."
+          - "Spoke at Don-State Technical University Spring Hackathon 2025 on a student's transition from classrooms to cybersecurity."
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - company: National Cyber Security Center of Vietnam (NCSC-VN)
+        position: Penetration Tester Intern
+        start_date: "2024-02"
+        end_date: "2024-10"
+        location: Hanoi, Vietnam
+        highlights:
+          - "Studied and verified common web vulnerabilities with reference to the OWASP Top 10."
+          - "Participated in the APCERT 2024 International Drill on APT incident response."
 
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+      - company: School of Information and Communication Technology (SoICT), HUST
+        position: Teaching Assistant, Computer Networks
+        start_date: "2024-02"
+        end_date: "2024-05"
+        location: Hanoi, Vietnam
+        highlights:
+          - "Supported two laboratory classes of approximately 60 students each."
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+    Honors & Awards:
+      - name: 2nd Place, Information Technology Track
+        date: "2026-05"
+        location: 43rd Annual Student Research Conference, HUST
+        summary: "Recognized for empirical research on Vietnam's AS-level Internet topology, peering dynamics, and national routing resilience."
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+      - name: Delegate
+        date: "2026-03"
+        location: Global Cybersecurity Camp 2026, Vietnam Security (VNSEC) Foundation
+        summary: Selected as one of six Vietnamese student delegates for the international cybersecurity training program.
 
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: Selected Participant
+        date: "2025-07"
+        location: Positive Hack Camp 2025, Positive Technologies
+        summary: Selected among 91 young professionals from 25 countries for hands-on cybersecurity training in Moscow.
+
+      - name: Fellow
+        date: "2024-06"
+        location: NUS Young Fellowship Programme, National University of Singapore
+        summary: "Completed a programme on generative AI and future PhD studies; received an Honorable Mention in the Three-Minute Thesis competition."
+
+      - name: Student Delegate
+        date: "2024-06"
+        location: Temasek Foundation Specialist Community Action and Leadership Exchange
+        summary: One of 20 HUST students selected for a youth exchange with Temasek Polytechnic.
+
+      - name: 3rd Prize
+        date: "2024-05"
+        location: Student Creative Ideas Challenge, SoICT HUST
+        summary: Developed a team solution to help high school students identify suitable university programs.
+
+    Technical Skills:
+      - label: Network and Infrastructure Security
+        details: BGP routing analysis, AS topology mapping, Wireshark, Nmap, DNS, WHOIS, Certificate Transparency
+      - label: Cybersecurity and Threat Intelligence
+        details: Web application security testing, threat intelligence, malicious-domain takedown, Indicators of Compromise analysis
+      - label: IT Governance, Risk, and Compliance
+        details: ITGC auditing, access controls, system configuration reviews, privacy compliance
+      - label: Programming and Tooling
+        details: Python, C, C++, Java, Kotlin, Bash, Linux, Git, Docker, Typst, LaTeX
+
+    Certifications:
+      - name: CompTIA Security+
+        date: "2026-02"
+      - name: Google IT Automation with Python Specialization
+        date: "2024-08"
+      - name: Google Cyber Security Specialization
+        date: "2024-07"
 
     Languages:
-      - name: German
-        summary: "Native speaker"
+      - label: Vietnamese
+        details: Native
+      - label: English
+        details: IELTS 8.0 (Nov 2026)
+      - label: Japanese
+        details: JLPT N3 (Aug 2026)
+      - label: Chinese
+        details: HSK 3 and HSKK (Mar 2026)
 
-      - name: English
-        summary: "Fluent"
+    Referees:
+      - name: Assoc. Prof. Dieu-Linh Truong, PhD
+        summary: "Coordinator, Global ICT Program, SoICT, HUST. Email: linhtd@soict.hust.edu.vn. Tel: +84-949-455-961. Website: https://users.soict.hust.edu.vn/linhtd/"
 
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Assoc. Prof. Van-Linh Nguyen, PhD
+        summary: "Head, Computer Information Security Laboratory (CISLab), National Chung Cheng University. Email: nvlinh@cs.ccu.edu.tw. Tel: +886-5-272-0411 ext. 33140. Website: https://sites.google.com/view/nvlinh"
