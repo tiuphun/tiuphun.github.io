@@ -21,7 +21,7 @@ cv:
         location: Hanoi, Vietnam
         highlights:
           - "CGPA: 3.44/4.00."
-          - "Relevant coursework: Information Security, Computer Networks, Computer Architecture, Embedded Systems, Operating Systems, and Databases."
+          - "Related coursework: Introduction to Information Security, Computer Network, Computer Architecture, Embedded Systems, Operating Systems, and Databases."
 
       - institution: Southern Federal University (formerly Rostov State University)
         area: Exchange studies
@@ -31,20 +31,20 @@ cv:
         location: Rostov-on-Don, Russia
         highlights:
           - "GPA: 4.0/4.0; completed 15 ECTS."
-          - "Coursework: Mathematical Modelling in Finance, Mathematical Models of Processes and Systems, and Modern Optimization Methods."
+          - "Selected coursework: Mathematical Modelling in Finance, Mathematical Models of Processes and Systems, and Modern Optimization Methods."
 
-    Research & Publications:
+    Scientific Research & Publications:
       - name: "Vietnam's AS-Level Internet Topology: A BGP Analysis of Interconnection and VNIX's Role"
         date: "Accepted, 2026"
-        summary: "First-author paper with Dieu Linh Truong, accepted at the 15th International Symposium on Information and Communication Technology (SOICT 2026), Springer Nature."
+        summary: "First-author paper by Tieu-Phuong Nguyen and Dieu-Linh Truong, accepted at the 15th International Symposium on Information and Communication Technology (SOICT 2026), Springer Nature."
 
       - name: "Taiwan's Digital Sovereignty: Charting the Physical and Logical Foundations of its Cyberspace — A Foundational Study of Taiwan's Critical Internet Infrastructure"
         start_date: "2025-08"
         end_date: "2025-11"
         location: Computer Information Security Laboratory (CISLab), National Chung Cheng University, Chiayi, Taiwan
-        summary: "Visiting research assistant through the Taiwan Education Experience Program (TEEP); a foundational study of Taiwan's critical Internet infrastructure."
+        summary: "Visiting research assistant through the Taiwan Education Experience Program (TEEP), advised by Assoc. Prof. Van-Linh Nguyen."
         highlights:
-          - "Examined submarine cable landing dependencies, Internet Exchange Points (IXPs), and Autonomous System (AS) routing paths to assess backbone resilience."
+          - "Studied submarine cable landing dependencies, Internet Exchange Points (IXPs), and Autonomous System (AS) routing paths to assess Taiwan's critical-infrastructure resilience."
 
     Work Experience:
       - company: Group-IB
@@ -53,8 +53,8 @@ cv:
         end_date: present
         location: Hanoi, Vietnam
         highlights:
-          - "Execute takedowns of malicious domains and fraudulent content to mitigate impersonation risks for banks and businesses across APAC."
-          - "Analyze digital threat intelligence and help strengthen client resilience to emerging threats."
+          - "Execute takedown procedures for malicious domains and fraudulent content to mitigate online impersonation risks for major banks and businesses across APAC."
+          - "Analyze digital threat intelligence and strengthen client resilience against emerging threats."
 
       - company: Deloitte
         position: IT Auditor
@@ -62,8 +62,8 @@ cv:
         end_date: "2026-06"
         location: Hanoi, Vietnam
         highlights:
-          - "Assessed IT General Controls and General Technology and Application Controls across client environments."
-          - "Advised banking clients on application development, privacy policies, and compliance with Vietnam's Law 91 and Decree 356."
+          - "Conducted IT General Controls (ITGC) and General Technology and Application Controls (GTAC) assessments of system configurations, access controls, and technical compliance."
+          - "Consulted banking clients on application development, privacy policies, and compliance with Vietnam's Personal Data Protection regulations (Law 91 and Decree 356)."
           - "Recognized as Deloitte Southeast Asia Amplify Intern of the Week."
 
       - company: Centre-Invest Bank
@@ -72,8 +72,8 @@ cv:
         end_date: "2025-06"
         location: Rostov-on-Don, Russia
         highlights:
-          - "Completed weekly DevOps and Kotlin development training."
-          - "Spoke at Don-State Technical University Spring Hackathon 2025 on a student's transition from classrooms to cybersecurity."
+          - "Attended weekly team training in DevOps and Kotlin development."
+          - "Spoke at Don-State Technical University Spring Hackathon 2025 on 'From Classrooms to Cybersecurity: A Student's Transition to the Industry.'"
 
       - company: National Cyber Security Center of Vietnam (NCSC-VN)
         position: Penetration Tester Intern
@@ -81,79 +81,86 @@ cv:
         end_date: "2024-10"
         location: Hanoi, Vietnam
         highlights:
-          - "Studied and verified common web vulnerabilities with reference to the OWASP Top 10."
-          - "Participated in the APCERT 2024 International Drill on APT incident response."
+          - "Studied and verified basic web vulnerabilities with reference to the OWASP Top 10."
+          - "Participated in the APCERT 2024 International Drill, 'APT Group Attack Response: Where is Wally.'"
 
       - company: School of Information and Communication Technology (SoICT), HUST
-        position: Teaching Assistant, Computer Networks
+        position: Teaching Assistant
         start_date: "2024-02"
         end_date: "2024-05"
         location: Hanoi, Vietnam
+        summary: Computer Network, Spring 2024.
         highlights:
           - "Supported two laboratory classes of approximately 60 students each."
 
     Honors & Awards:
       - name: 2nd Place, Information Technology Track
-        date: "2026-05"
+        date: "May 2026"
         location: 43rd Annual Student Research Conference, HUST
-        summary: "Recognized for empirical research on Vietnam's AS-level Internet topology, peering dynamics, and national routing resilience."
+        summary: "Awarded for empirical research on Vietnam's AS-level Internet topology, peering dynamics, and national routing resilience."
 
       - name: Delegate
-        date: "2026-03"
-        location: Global Cybersecurity Camp 2026, Vietnam Security (VNSEC) Foundation
-        summary: Selected as one of six Vietnamese student delegates for the international cybersecurity training program.
+        date: "March 2026"
+        location: Global Cybersecurity Camp (GCC) 2026, Vietnam Security (VNSEC) Foundation
+        summary: "One of six Vietnamese student delegates at the week-long international cybersecurity training program."
 
       - name: Selected Participant
-        date: "2025-07"
-        location: Positive Hack Camp 2025, Positive Technologies
-        summary: Selected among 91 young professionals from 25 countries for hands-on cybersecurity training in Moscow.
+        date: "July 2025"
+        location: Positive Hack Camp 2025, Positive Technologies, Moscow
+        summary: "Selected among 91 young professionals from 25 countries for hands-on ethical-hacking training and cybersecurity challenges."
 
       - name: Fellow
-        date: "2024-06"
+        date: "June 2024"
         location: NUS Young Fellowship Programme, National University of Singapore
-        summary: "Completed a programme on generative AI and future PhD studies; received an Honorable Mention in the Three-Minute Thesis competition."
+        summary: "Studied generative AI and its impact on future PhD studies; received an Honorable Mention in the Three-Minute Thesis (3MT) Competition."
 
       - name: Student Delegate
-        date: "2024-06"
-        location: Temasek Foundation Specialist Community Action and Leadership Exchange
-        summary: One of 20 HUST students selected for a youth exchange with Temasek Polytechnic.
+        date: "June 2024"
+        location: Temasek Foundation Specialist Community Action and Leadership Exchange (TF-SCALE)
+        summary: "One of 20 HUST students selected for an exchange program with Temasek Polytechnic."
 
       - name: 3rd Prize
-        date: "2024-05"
-        location: Student Creative Ideas Challenge, SoICT HUST
-        summary: Developed a team solution to help high school students identify suitable university programs.
+        date: "May 2024"
+        location: Student Creative Ideas Challenge (SCIC), SoICT HUST
+        summary: "Developed a solution with a team of five to help high school students find suitable university programs."
 
     Technical Skills:
       - label: Network and Infrastructure Security
-        details: BGP routing analysis, AS topology mapping, Wireshark, Nmap, DNS, WHOIS, Certificate Transparency
-      - label: Cybersecurity and Threat Intelligence
-        details: Web application security testing, threat intelligence, malicious-domain takedown, Indicators of Compromise analysis
+        details: BGP routing analysis, AS topology mapping, Wireshark, Nmap, DNS and WHOIS enumeration, Certificate Transparency reconnaissance
+      - label: Offensive Security and Threat Intelligence
+        details: Web application penetration testing, adversary-infrastructure tracking, malicious-domain takedown, Indicators of Compromise analysis
       - label: IT Governance, Risk, and Compliance
-        details: ITGC auditing, access controls, system configuration reviews, privacy compliance
+        details: ITGC auditing, access-control and system-configuration reviews, personal-data privacy compliance
       - label: Programming and Tooling
-        details: Python, C, C++, Java, Kotlin, Bash, Linux, Git, Docker, Typst, LaTeX
+        details: Python, C, C++, Java, Kotlin, Bash, Linux CLI, Git, Docker, Typst, LaTeX
 
     Certifications:
       - name: CompTIA Security+
-        date: "2026-02"
+        date: "February 2026"
       - name: Google IT Automation with Python Specialization
-        date: "2024-08"
+        date: "August 2024"
       - name: Google Cyber Security Specialization
-        date: "2024-07"
+        date: "July 2024"
 
     Languages:
       - label: Vietnamese
         details: Native
       - label: English
-        details: IELTS 8.0 (Nov 2026)
+        details: IELTS 8.0 (November 2026)
       - label: Japanese
-        details: JLPT N3 (Aug 2026)
+        details: JLPT N3 (August 2026)
       - label: Chinese
-        details: HSK 3 and HSKK (Mar 2026)
+        details: HSK 3 and HSKK (March 2026)
+
+    Extracurricular Activities:
+      - name: Contemporary Dance
+        summary: "Dance at Kinergie Studio and participation in collaborative productions with Vincom Center for Contemporary Art (Vietnam), The Japan Foundation (Japan), Atelier Théâtre et Arts (France), Dame de Pic Company (Belgium), and OXFAM (United Kingdom)."
+      - name: Writing
+        summary: "Technical and personal writing at [tieuphuong.com](https://tieuphuong.com)."
 
     Referees:
       - name: Assoc. Prof. Dieu-Linh Truong, PhD
-        summary: "Coordinator, Global ICT Program, SoICT, HUST. Email: linhtd@soict.hust.edu.vn. Tel: +84-949-455-961. Website: https://users.soict.hust.edu.vn/linhtd/"
+        summary: "Coordinator, Global ICT Program; Department of Computer Engineering, SoICT, HUST. Room 801, B1 Building, 1 Dai Co Viet Street, Hai Ba Trung, Hanoi, Vietnam. Email: linhtd@soict.hust.edu.vn. Tel: +84-949-455-961. https://users.soict.hust.edu.vn/linhtd/"
 
       - name: Assoc. Prof. Van-Linh Nguyen, PhD
-        summary: "Head, Computer Information Security Laboratory (CISLab), National Chung Cheng University. Email: nvlinh@cs.ccu.edu.tw. Tel: +886-5-272-0411 ext. 33140. Website: https://sites.google.com/view/nvlinh"
+        summary: "Head, Computer Information Security Laboratory (CISLab); Department of Computer Science and Information Engineering, College of Engineering, National Chung Cheng University, Chiayi, Taiwan. Email: nvlinh@cs.ccu.edu.tw. Tel: +886-5-272-0411 ext. 33140. https://sites.google.com/view/nvlinh"

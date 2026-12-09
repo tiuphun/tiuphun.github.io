@@ -6,6 +6,6 @@ importance: 1
 category: research
 ---
 
-VN-AS-Topo studies Vietnam's Internet topology at the Autonomous System (AS) level using Border Gateway Protocol (BGP) data. The work examines interconnection and peering patterns, with particular attention to the role of the Vietnam National Internet eXchange (VNIX) in domestic routing.
+VN-AS-Topo is a BGP routing-data collection and graph-analysis pipeline for mapping Vietnam's Autonomous System (AS)-level Internet topology. It examines domestic interconnection and peering dynamics, with particular attention to VNIX's role in national routing.
 
 This research forms the basis of my first-author paper, **"Vietnam's AS-Level Internet Topology: A BGP Analysis of Interconnection and VNIX's Role,"** accepted at SOICT 2026 for publication by Springer Nature.
