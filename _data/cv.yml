@@ -120,11 +120,11 @@ cv:
         location: Moscow, Russia
         summary: "Chosen among 91 young professionals from 25 countries for hands-on ethical-hacking training and real-world cybersecurity challenges."
 
-      - title: Fellow & 3MT Honorable Mention
+      - title: Fellow
         awarder: NUS Young Fellowship Programme — National University of Singapore (NUS)
         date: "2024-06"
         location: Singapore
-        summary: "Studied generative AI and PhD research at NUS Graduate School; received an Honorable Mention in the Three-Minute Thesis (3MT) Competition."
+        summary: "Studied generative AI and its effects on PhD research at NUS Graduate School; received an Honorable Mention in the Three-Minute Thesis (3MT) Competition."
 
       - title: Student Delegate
         awarder: Temasek Foundation Specialist Community Action and Leadership Exchange (TF-SCALE)
@@ -168,7 +168,6 @@ cv:
           - Linux CLI
           - Git
           - Docker
-          - Typst
           - LaTeX
 
     Certifications:
@@ -194,23 +193,27 @@ cv:
 
     Extracurricular Activities:
       - name: Contemporary Dance
-        summary: "Kinergie Studio and collaborative productions with Vincom Center for Contemporary Art (Vietnam), The Japan Foundation (Japan), Atelier Théâtre et Arts (France), Dame de Pic Company (Belgium), and OXFAM (United Kingdom)."
+        summary: "Collaborative productions with Vincom Center for Contemporary Art (Vietnam), The Japan Foundation (Japan), Atelier Théâtre et Arts (France), Dame de Pic Company (Belgium), OXFAM (United Kingdom), and more."
       - name: Writing
         summary: 'Technical and personal blogging at <a href="https://tieuphuong.com">tieuphuong.com</a>.'
 
     Referees:
       - position: Coordinator of Global ICT Program
         name: Assoc. Prof. Dieu-Linh Truong, PhD
-        institution: School of Information and Communication Technology (SoICT), HUST
+        institution: Department of Computer Engineering, School of Information and Communication Technology (SoICT), Hanoi University of Science and Technology (HUST)
         location: Hanoi, Vietnam
-        reference: "Department of Computer Engineering, School of Information and Communication Technology (SoICT), HUST. Address: Room 801, B1 Building, HUST, 1 Dai Co Viet Street, Hai Ba Trung, Hanoi, Vietnam. Email: linhtd@soict.hust.edu.vn | Tel: +84-949-455-961."
         highlights:
+          - 'Address: Address: Room 801, B1 Building, HUST, 1 Dai Co Viet Street, Hai Ba Trung, Hanoi, Vietnam'
+          - 'Email: <a href="mailto:linhtd@soict.hust.edu.vn">linhtd@soict.hust.edu.vn</a>'
+          - 'Tel: +84-949-455-961.'
           - 'Website: <a href="https://users.soict.hust.edu.vn/linhtd/">users.soict.hust.edu.vn/linhtd</a>'
 
       - position: Head, Computer Information Security Laboratory (CISLab)
         name: Assoc. Prof. Van-Linh Nguyen, PhD
-        institution: National Chung Cheng University (CCU)
+        institution: Department of Computer Science and Information Engineering (CSIE), College of Engineering, National Chung Cheng University (CCU)
         location: Chiayi, Taiwan
-        reference: "Department of Computer Science and Information Engineering (CSIE), College of Engineering, National Chung Cheng University (CCU). Address: Room 302 (EA302), CSIE Building, CCU, Chiayi, Taiwan 621301. Email: nvlinh@cs.ccu.edu.tw | Tel: +886-5-272-0411 ext. 33140."
         highlights:
+          - 'Address: Room 302 (EA302), CSIE Building, CCU, Chiayi, Taiwan 621301'
+          - 'Email: <a href="mailto:nvlinh@cs.ccu.edu.tw">nvlinh@cs.ccu.edu.tw</a>'
+          - 'Tel: +886-5-272-0411 ext. 33140.'
           - 'Website: <a href="https://sites.google.com/view/nvlinh">sites.google.com/view/nvlinh</a>'
