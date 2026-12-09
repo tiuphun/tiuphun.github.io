@@ -3,7 +3,7 @@ layout: about
 title: About
 permalink: /
 subtitle: Cybersecurity researcher focused on Internet routing and critical infrastructure
-nav: true
+nav: false
 nav_order: 1
 
 profile:
