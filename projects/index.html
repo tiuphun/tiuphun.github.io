@@ -1,129 +1,260 @@
-<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Projects | Tieu-Phuong Nguyen </title> <meta name="author" content="Tieu-Phuong Nguyen"> <meta name="description" content="Open-source tools, Internet measurement pipelines, and academic engineering projects."> <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Projects | Tieu-Phuong Nguyen </title> <meta name="author" content="Tieu-Phuong Nguyen"> <meta name="description" content="Research prototypes, Internet measurement tools, CTF writeups, and academic capstone projects."> <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
   :root {
     --max-content-width: 930px;
   }
 </style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://tiuphun.github.io/projects/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
     initTheme();
-  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> Tieu-Phuong Nguyen </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">About </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/">Research </a> </li> <li class="nav-item active"> <a class="nav-link" href="/projects/">Projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Projects</h1> <p class="post-description">Open-source tools, Internet measurement pipelines, and academic engineering projects.</p> </header> <article> <style>
-  .project-filter-bar {
-    margin: 1.25rem 0 2rem;
-  }
-  .project-filter-input {
-    width: 100%;
-    max-width: 360px;
-    padding: 0.45rem 0.85rem;
-    font-size: 0.9rem;
-    color: var(--global-text-color);
-    background-color: var(--global-bg-color);
-    border: 1px solid var(--global-divider-color);
-    border-radius: 5px;
-    outline: none;
-  }
-  .project-filter-input:focus {
-    border-color: var(--global-theme-color);
-  }
-  .project-category-group {
-    margin-bottom: 2.5rem;
-  }
-  .project-category-header {
-    text-align: right;
-    font-size: 1.35rem;
-    font-weight: 500;
-    color: var(--global-text-color-light);
-    opacity: 0.55;
-    padding-bottom: 0.4rem;
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> Tieu-Phuong Nguyen </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">About </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/">Research </a> </li> <li class="nav-item active"> <a class="nav-link" href="/projects/">Projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Projects</h1> <p class="post-description">Research prototypes, Internet measurement tools, CTF writeups, and academic capstone projects.</p> </header> <article> <style>
+  .archive-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 1.5rem 0 1.25rem;
+    padding-bottom: 1rem;
     border-bottom: 1px solid var(--global-divider-color);
-    margin-bottom: 0.5rem;
   }
-  .project-row {
-    display: grid;
-    grid-template-columns: 120px 1fr;
-    gap: 1.5rem;
-    padding: 1.15rem 0;
-    border-bottom: 1px solid var(--global-divider-color);
-    align-items: start;
-  }
-  .project-badge {
-    display: inline-block;
-    width: 100%;
-    padding: 0.3rem 0.5rem;
-    font-size: 0.72rem;
-    font-weight: 600;
-    letter-spacing: 0.03em;
-    text-align: center;
-    text-transform: uppercase;
-    color: #ffffff;
-    background-color: var(--global-theme-color);
-    border-radius: 4px;
-  }
-  .project-title {
-    font-size: 1.02rem;
-    font-weight: 600;
-    color: var(--global-text-color);
-    margin: 0 0 0.3rem;
-  }
-  .project-title a {
-    color: inherit;
-    text-decoration: none;
-  }
-  .project-title a:hover {
-    color: var(--global-theme-color);
-  }
-  .project-desc {
-    font-size: 0.92rem;
-    line-height: 1.55;
-    color: var(--global-text-color-light);
-    margin: 0 0 0.65rem;
-  }
-  .project-links {
+  .archive-filters {
     display: flex;
     flex-wrap: wrap;
     gap: 0.45rem;
   }
-  .project-btn {
-    display: inline-block;
-    padding: 0.18rem 0.65rem;
-    font-size: 0.74rem;
+  .filter-pill,
+  .expand-all-btn {
+    padding: 0.32rem 0.72rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--global-text-color-light);
+    background: transparent;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .filter-pill span {
+    opacity: 0.7;
+    margin-left: 0.25rem;
     font-weight: 500;
-    letter-spacing: 0.03em;
+  }
+  .filter-pill:hover,
+  .expand-all-btn:hover {
+    border-color: var(--global-theme-color);
+    color: var(--global-theme-color);
+  }
+  .filter-pill.active {
+    background-color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+    color: #ffffff;
+  }
+  .filter-pill.active span {
+    opacity: 0.9;
+  }
+
+  .archive-list {
+    display: flex;
+    flex-direction: column;
+  }
+  .archive-item {
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+  .archive-row {
+    display: grid;
+    grid-template-columns: 115px 1fr 28px;
+    gap: 1rem;
+    align-items: center;
+    padding: 0.95rem 0.25rem;
+    cursor: pointer;
+    user-select: none;
+  }
+  .archive-row:hover .archive-title {
+    color: var(--global-theme-color);
+  }
+  .archive-date {
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--global-theme-color);
+  }
+  .archive-title-wrap {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+  }
+  .archive-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--global-text-color);
+    transition: color 0.15s ease;
+  }
+  .archive-cat-tag {
+    padding: 0.12rem 0.45rem;
+    font-size: 0.64rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--global-theme-color);
+    border: 1px solid var(--global-theme-color);
+    border-radius: 2px;
+    opacity: 0.85;
+  }
+  .archive-toggle {
+    width: 24px;
+    height: 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    color: var(--global-text-color-light);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 3px;
+    background: transparent;
+    transition: all 0.15s ease;
+  }
+  .archive-item.open .archive-toggle {
+    background-color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+    color: #ffffff;
+    transform: rotate(90deg);
+  }
+
+  .archive-drawer {
+    display: none;
+    margin: 0 0 1.25rem 131px;
+    padding: 1.1rem 1.25rem;
+    background-color: var(--global-card-bg-color, rgba(127, 127, 127, 0.04));
+    border: 1px solid var(--global-divider-color);
+    border-left: 3px solid var(--global-theme-color);
+    border-radius: 4px;
+  }
+  .archive-item.open .archive-drawer {
+    display: block;
+  }
+  .archive-meta {
+    font-size: 0.8rem;
+    line-height: 1.55;
+    color: var(--global-text-color-light);
+    margin-bottom: 0.75rem;
+  }
+  .archive-meta-label {
+    font-weight: 700;
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
     text-transform: uppercase;
     color: var(--global-text-color);
-    border: 1px solid var(--global-text-color);
+    margin-right: 0.35rem;
+  }
+  .archive-bullets {
+    margin: 0 0 0.95rem 1.1rem;
+    padding: 0;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: var(--global-text-color);
+  }
+  .archive-bullets li {
+    margin-bottom: 0.35rem;
+  }
+  .archive-drawer-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--global-divider-color);
+  }
+  .archive-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .archive-tag {
+    padding: 0.14rem 0.5rem;
+    font-size: 0.72rem;
+    color: var(--global-text-color-light);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 3px;
+  }
+  .archive-repo-btn {
+    display: inline-block;
+    padding: 0.24rem 0.7rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--global-theme-color);
+    border: 1px solid var(--global-theme-color);
     border-radius: 3px;
     text-decoration: none;
     transition: all 0.15s ease;
   }
-  .project-btn:hover {
-    color: var(--global-theme-color);
-    border-color: var(--global-theme-color);
+  .archive-repo-btn:hover {
+    background-color: var(--global-theme-color);
+    color: #ffffff;
     text-decoration: none;
   }
-  @media (max-width: 640px) {
-    .project-row {
-      grid-template-columns: 1fr;
-      gap: 0.6rem;
+
+  @media (max-width: 680px) {
+    .archive-row {
+      grid-template-columns: 1fr 28px;
+      gap: 0.35rem;
     }
-    .project-badge {
-      width: auto;
+    .archive-date {
+      grid-column: 1 / -1;
     }
-    .project-category-header {
-      text-align: left;
-      font-size: 1.15rem;
+    .archive-drawer {
+      margin-left: 0;
     }
   }
-</style> <div class="project-filter-bar"> <input type="text" id="project-filter" class="project-filter-input" placeholder="Type to filter" aria-label="Filter projects"> </div> <div class="projects-list"> <section class="project-category-group" data-category="Internet Routing &amp; Infrastructure Measurements"> <h2 class="project-category-header">Internet Routing &amp; Infrastructure Measurements</h2> <article class="project-row" data-search="vn-as-topo: vietnam autonomous system topology mapper bgp routing data collection and graph-analysis pipeline mapping domestic autonomous system (as) interconnections, transit dependencies, and vnix peering dynamics in vietnam. bgp / as"> <div> <span class="project-badge">BGP / AS</span> </div> <div> <h3 class="project-title"> <a href="https://github.com/tiuphun/VN-AS-Topo" target="_blank" rel="noopener">VN-AS-Topo: Vietnam Autonomous System Topology Mapper</a> </h3> <p class="project-desc">BGP routing data collection and graph-analysis pipeline mapping domestic Autonomous System (AS) interconnections, transit dependencies, and VNIX peering dynamics in Vietnam.</p> <div class="project-links"> <a href="https://github.com/tiuphun/VN-AS-Topo" class="project-btn" target="_blank" rel="noopener">GitHub</a> </div> </div> </article> <article class="project-row" data-search="twaren backbone topology &amp; peering analysis empirical measurement and topology mapping of the taiwan advanced research and education network (twaren), examining academic backbone connectivity and domestic/international peering paths. taiwan ixp"> <div> <span class="project-badge">Taiwan IXP</span> </div> <div> <h3 class="project-title"> <a href="https://github.com/tiuphun/twaren" target="_blank" rel="noopener">TWAREN Backbone Topology &amp; Peering Analysis</a> </h3> <p class="project-desc">Empirical measurement and topology mapping of the Taiwan Advanced Research and Education Network (TWAREN), examining academic backbone connectivity and domestic/international peering paths.</p> <div class="project-links"> <a href="https://github.com/tiuphun/twaren" class="project-btn" target="_blank" rel="noopener">GitHub</a> </div> </div> </article> <article class="project-row" data-search="taiwan commercial isp interconnection study (hinet, seednet &amp; tfn) comparative as-level routing and interconnection analysis across taiwan's three major commercial providers—hinet (chunghwa telecom), seednet, and taiwan fixed network (tfn)—to assess backbone resilience. as routing"> <div> <span class="project-badge">AS Routing</span> </div> <div> <h3 class="project-title"> <a href="https://github.com/tiuphun/hinet-seednet-tfn" target="_blank" rel="noopener">Taiwan Commercial ISP Interconnection Study (HiNet, Seednet &amp; TFN)</a> </h3> <p class="project-desc">Comparative AS-level routing and interconnection analysis across Taiwan's three major commercial providers—HiNet (Chunghwa Telecom), Seednet, and Taiwan Fixed Network (TFN)—to assess backbone resilience.</p> <div class="project-links"> <a href="https://github.com/tiuphun/hinet-seednet-tfn" class="project-btn" target="_blank" rel="noopener">GitHub</a> </div> </div> </article> <article class="project-row" data-search="bgpmon: border gateway protocol route monitoring pipeline automated border gateway protocol (bgp) telemetry collector and path-change parser designed to track prefix announcements, as-path transitions, and routing anomalies. bgp monitor"> <div> <span class="project-badge">BGP Monitor</span> </div> <div> <h3 class="project-title"> <a href="https://github.com/tiuphun/bgpmon" target="_blank" rel="noopener">BGPMon: Border Gateway Protocol Route Monitoring Pipeline</a> </h3> <p class="project-desc">Automated Border Gateway Protocol (BGP) telemetry collector and path-change parser designed to track prefix announcements, AS-path transitions, and routing anomalies.</p> <div class="project-links"> <a href="https://github.com/tiuphun/bgpmon" class="project-btn" target="_blank" rel="noopener">GitHub</a> </div> </div> </article> <article class="project-row" data-search="geo-ip: ip geolocation accuracy &amp; infrastructure mapping cross-validation toolkit comparing commercial ip geolocation databases against active network measurements and whois/as records to evaluate physical infrastructure placement accuracy. measurement"> <div> <span class="project-badge">Measurement</span> </div> <div> <h3 class="project-title"> <a href="https://github.com/tiuphun/geo-ip" target="_blank" rel="noopener">Geo-IP: IP Geolocation Accuracy &amp; Infrastructure Mapping</a> </h3> <p class="project-desc">Cross-validation toolkit comparing commercial IP geolocation databases against active network measurements and WHOIS/AS records to evaluate physical infrastructure placement accuracy.</p> <div class="project-links"> <a href="https://github.com/tiuphun/geo-ip" class="project-btn" target="_blank" rel="noopener">GitHub</a> </div> </div> </article> </section> <section class="project-category-group" data-category="Cybersecurity Drills &amp; Offensive Security"> <h2 class="project-category-header">Cybersecurity Drills &amp; Offensive Security</h2> <article class="project-row" data-search="apcert 2024 international incident response drill forensic artifacts, indicators of compromise (ioc) triage notes, and attack-path analysis from the apcert 2024 international exercise ('apt group attack response: where is wally'). incident drill"> <div> <span class="project-badge">Incident Drill</span> </div> <div> <h3 class="project-title"> <a href="https://github.com/tiuphun/apcert2024" target="_blank" rel="noopener">APCERT 2024 International Incident Response Drill</a> </h3> <p class="project-desc">Forensic artifacts, Indicators of Compromise (IoC) triage notes, and attack-path analysis from the APCERT 2024 international exercise ('APT Group Attack Response: Where is Wally').</p> <div class="project-links"> <a href="https://github.com/tiuphun/apcert2024" class="project-btn" target="_blank" rel="noopener">GitHub</a> </div> </div> </article> <article class="project-row" data-search="root-me security &amp; ctf challenge writeups structured writeups, exploit scripts, and methodology notes covering web application vulnerabilities, network protocol analysis, and offensive security challenges on root-me. ctf / security"> <div> <span class="project-badge">CTF / Security</span> </div> <div> <h3 class="project-title"> <a href="https://github.com/tiuphun/rootme" target="_blank" rel="noopener">Root-Me Security &amp; CTF Challenge Writeups</a> </h3> <p class="project-desc">Structured writeups, exploit scripts, and methodology notes covering web application vulnerabilities, network protocol analysis, and offensive security challenges on Root-Me.</p> <div class="project-links"> <a href="https://github.com/tiuphun/rootme" class="project-btn" target="_blank" rel="noopener">GitHub</a> </div> </div> </article> </section> <section class="project-category-group" data-category="Academic Capstones &amp; Software Engineering"> <h2 class="project-category-header">Academic Capstones &amp; Software Engineering</h2> <article class="project-row" data-search="android malware analysis — graduation research 2 (gr2) graduation research 2 at hust focused on static analysis of android apks to identify malicious behavior, using tools including androguard, jadx, apktool, and ghidra. hust gr2"> <div> <span class="project-badge">HUST GR2</span> </div> <div> <h3 class="project-title"> <a href="https://github.com/tiuphun/gr2" target="_blank" rel="noopener">Android Malware Analysis — Graduation Research 2 (GR2)</a> </h3> <p class="project-desc">Graduation Research 2 at HUST focused on static analysis of Android APKs to identify malicious behavior, using tools including Androguard, JADX, APKTool, and Ghidra.</p> <div class="project-links"> <a href="https://github.com/tiuphun/gr2" class="project-btn" target="_blank" rel="noopener">GitHub</a> </div> </div> </article> <article class="project-row" data-search="arduino &amp; mqtt sensor project — graduation research 1 (gr1) graduation research 1 project learning arduino and embedded systems by publishing sensor readings to an mqtt broker and subscribing to retrieve them remotely. hust gr1"> <div> <span class="project-badge">HUST GR1</span> </div> <div> <h3 class="project-title"> <a href="https://github.com/tiuphun/gr1" target="_blank" rel="noopener">Arduino &amp; MQTT Sensor Project — Graduation Research 1 (GR1)</a> </h3> <p class="project-desc">Graduation Research 1 project learning Arduino and embedded systems by publishing sensor readings to an MQTT broker and subscribing to retrieve them remotely.</p> <div class="project-links"> <a href="https://github.com/tiuphun/gr1" class="project-btn" target="_blank" rel="noopener">GitHub</a> </div> </div> </article> <article class="project-row" data-search="smarterra — iot smart terrarium server node.js and express rest api for an iot smart terrarium, handling mqtt sensor readings for temperature, humidity, and moisture, plus fan and pump commands. software"> <div> <span class="project-badge">Software</span> </div> <div> <h3 class="project-title"> <a href="https://github.com/tiuphun/smarterra" target="_blank" rel="noopener">SmarTerra — IoT Smart Terrarium Server</a> </h3> <p class="project-desc">Node.js and Express REST API for an IoT smart terrarium, handling MQTT sensor readings for temperature, humidity, and moisture, plus fan and pump commands.</p> <div class="project-links"> <a href="https://github.com/tiuphun/smarterra" class="project-btn" target="_blank" rel="noopener">GitHub</a> </div> </div> </article> <article class="project-row" data-search="online rubik's cube game — network programming project c++ network-programming project implementing an online multiplayer rubik's cube game, with a server that handles client connections, json messages, rooms, players, and game sessions. algorithms"> <div> <span class="project-badge">Algorithms</span> </div> <div> <h3 class="project-title"> <a href="https://github.com/tiuphun/rubik" target="_blank" rel="noopener">Online Rubik's Cube Game — Network Programming Project</a> </h3> <p class="project-desc">C++ network-programming project implementing an online multiplayer Rubik's Cube game, with a server that handles client connections, JSON messages, rooms, players, and game sessions.</p> <div class="project-links"> <a href="https://github.com/tiuphun/rubik" class="project-btn" target="_blank" rel="noopener">GitHub</a> </div> </div> </article> </section> </div> <script>
-  document.getElementById("project-filter").addEventListener("input", function () {
-    const query = this.value.trim().toLowerCase();
-    document.querySelectorAll(".project-category-group").forEach((group) => {
-      let visibleCount = 0;
-      group.querySelectorAll(".project-row").forEach((row) => {
-        const match = !query || row.dataset.search.includes(query);
-        row.style.display = match ? "" : "none";
-        if (match) visibleCount++;
+</style> <div class="archive-controls"> <div class="archive-filters" role="tablist" aria-label="Filter projects by category"> <button class="filter-pill active" data-filter="ALL">All <span>11</span></button> <button class="filter-pill" data-filter="RESEARCH">Research <span>5</span></button> <button class="filter-pill" data-filter="CTF">CTF <span>2</span></button> <button class="filter-pill" data-filter="CAPSTONE">Capstone <span>4</span></button> </div> <button class="expand-all-btn" id="toggle-expand-all" type="button">Expand All</button> </div> <div class="archive-list" id="project-archive-list"> <article class="archive-item" data-category="RESEARCH"> <div class="archive-row" role="button" tabindex="0" aria-expanded="false"> <div class="archive-date">1970</div> <div class="archive-title-wrap"> <span class="archive-title">VN-AS-Topo: Mapping Vietnam's Autonomous System Topology</span> <span class="archive-cat-tag">RESEARCH</span> </div> <span class="archive-toggle" aria-hidden="true">▸</span> </div> <div class="archive-drawer"> <div class="archive-meta"> <div> <span class="archive-meta-label">Affiliation:</span> School of Information and Communication Technology (SoICT), Hanoi University of Science and Technology (HUST)</div> <div> <span class="archive-meta-label">Focus:</span> Internet Routing · BGP Analysis · AS-Level Topology</div> </div> <ul class="archive-bullets"> <li>Combines APNIC, CAIDA, PeeringDB, VNIX, and RouteViews data to map Vietnamese ASNs and interconnection relationships.</li> <li>Sanitizes BGP paths, classifies provider-customer and peer links, and analyzes the resulting topology with NetworkX.</li> </ul> <div class="archive-drawer-footer"> <div class="archive-tags"> <span class="archive-tag">Python</span> </div> <a href="https://github.com/tiuphun/VN-AS-Topo" class="archive-repo-btn" target="_blank" rel="noopener">GitHub ↗</a> </div> </div> </article> <article class="archive-item" data-category="RESEARCH"> <div class="archive-row" role="button" tabindex="0" aria-expanded="false"> <div class="archive-date">1970</div> <div class="archive-title-wrap"> <span class="archive-title">Taiwan Router IP Geolocation and Mapping</span> <span class="archive-cat-tag">RESEARCH</span> </div> <span class="archive-toggle" aria-hidden="true">▸</span> </div> <div class="archive-drawer"> <div class="archive-meta"> <div> <span class="archive-meta-label">Affiliation:</span> CISLab, National Chung Cheng University (CCU); TEEP Intern, Fall 2025</div> <div> <span class="archive-meta-label">Focus:</span> IP Geolocation · DNS Analysis · Infrastructure Mapping</div> </div> <ul class="archive-bullets"> <li>Uses the MaxMind GeoLite2 City database and reverse-DNS hostname hints to estimate locations for Taiwan router IP addresses.</li> <li>Calculates confidence scores and exports location data, coordinates, and accuracy details to CSV for visualization.</li> </ul> <div class="archive-drawer-footer"> <div class="archive-tags"> <span class="archive-tag">Python</span> <span class="archive-tag">ip-geolocation</span> <span class="archive-tag">maxmind-geoip2</span> </div> <a href="https://github.com/tiuphun/geo-ip" class="archive-repo-btn" target="_blank" rel="noopener">GitHub ↗</a> </div> </div> </article> <article class="archive-item" data-category="RESEARCH"> <div class="archive-row" role="button" tabindex="0" aria-expanded="false"> <div class="archive-date">1970</div> <div class="archive-title-wrap"> <span class="archive-title">Traceroute Topology Mapping of Taiwan's Major ISPs</span> <span class="archive-cat-tag">RESEARCH</span> </div> <span class="archive-toggle" aria-hidden="true">▸</span> </div> <div class="archive-drawer"> <div class="archive-meta"> <div> <span class="archive-meta-label">Affiliation:</span> CISLab, National Chung Cheng University (CCU)</div> <div> <span class="archive-meta-label">Focus:</span> Network Measurement · Traceroute · Taiwan ISP Topology</div> </div> <ul class="archive-bullets"> <li>Maps HiNet, SEEDnet, and Taiwan Fixed Network using traceroute targets across government, financial, education, and other sectors.</li> <li>Compares ICMP and TCP paths from multiple vantage points and analyzes AS paths, peering, load balancing, and topology.</li> </ul> <div class="archive-drawer-footer"> <div class="archive-tags"> <span class="archive-tag">Python</span> <span class="archive-tag">taiwan</span> <span class="archive-tag">topology-mapping</span> </div> <a href="https://github.com/tiuphun/hinet-seednet-tfn" class="archive-repo-btn" target="_blank" rel="noopener">GitHub ↗</a> </div> </div> </article> <article class="archive-item" data-category="RESEARCH"> <div class="archive-row" role="button" tabindex="0" aria-expanded="false"> <div class="archive-date">1970</div> <div class="archive-title-wrap"> <span class="archive-title">TWAREN Network Topology Mapping</span> <span class="archive-cat-tag">RESEARCH</span> </div> <span class="archive-toggle" aria-hidden="true">▸</span> </div> <div class="archive-drawer"> <div class="archive-meta"> <div> <span class="archive-meta-label">Affiliation:</span> CISLab, National Chung Cheng University (CCU)</div> <div> <span class="archive-meta-label">Focus:</span> Network Measurement · Traceroute · Research Network Topology</div> </div> <ul class="archive-bullets"> <li>Maps the Taiwan Advanced Research and Education Network (TWAREN), operated by Taiwan's National Center for High-performance Computing.</li> <li>Includes network-discovery and monitoring scripts, route data, and a route-analysis report for examining connectivity.</li> </ul> <div class="archive-drawer-footer"> <div class="archive-tags"> <span class="archive-tag">Python</span> <span class="archive-tag">research-network</span> <span class="archive-tag">twaren</span> </div> <a href="https://github.com/tiuphun/twaren" class="archive-repo-btn" target="_blank" rel="noopener">GitHub ↗</a> </div> </div> </article> <article class="archive-item" data-category="RESEARCH"> <div class="archive-row" role="button" tabindex="0" aria-expanded="false"> <div class="archive-date">1970</div> <div class="archive-title-wrap"> <span class="archive-title">BGPMon: Taiwan BGP Routing and Measurement Toolkit</span> <span class="archive-cat-tag">RESEARCH</span> </div> <span class="archive-toggle" aria-hidden="true">▸</span> </div> <div class="archive-drawer"> <div class="archive-meta"> <div> <span class="archive-meta-label">Affiliation:</span> CISLab, National Chung Cheng University (CCU); TEEP Intern, Fall 2025</div> <div> <span class="archive-meta-label">Focus:</span> BGP · RouteViews · AS Relationships · Traceroute</div> </div> <ul class="archive-bullets"> <li>Processes RouteViews BGP RIB data to extract Taiwan AS paths, prefixes, and next-hop IPs for network measurements.</li> <li>Builds prioritized traceroute target lists and includes scripts for AS relationship analysis, geolocation, and topology visualization.</li> </ul> <div class="archive-drawer-footer"> <div class="archive-tags"> <span class="archive-tag">Python</span> <span class="archive-tag">routeviews</span> <span class="archive-tag">taiwan-bgp</span> <span class="archive-tag">traceroute</span> </div> <a href="https://github.com/tiuphun/bgpmon" class="archive-repo-btn" target="_blank" rel="noopener">GitHub ↗</a> </div> </div> </article> <article class="archive-item" data-category="CAPSTONE"> <div class="archive-row" role="button" tabindex="0" aria-expanded="false"> <div class="archive-date">1970</div> <div class="archive-title-wrap"> <span class="archive-title">Android Malware Analysis — Graduation Research 2</span> <span class="archive-cat-tag">CAPSTONE</span> </div> <span class="archive-toggle" aria-hidden="true">▸</span> </div> <div class="archive-drawer"> <div class="archive-meta"> <div> <span class="archive-meta-label">Affiliation:</span> School of Information and Communication Technology (SoICT), Hanoi University of Science and Technology (HUST)</div> <div> <span class="archive-meta-label">Focus:</span> Android · Malware Analysis · Static Analysis</div> </div> <ul class="archive-bullets"> <li>Investigates static analysis methods for identifying malicious behavior in Android APK files.</li> <li>Uses Androguard, JADX, APKTool, and Ghidra to inspect APK structure, code, and analysis graphs.</li> </ul> <div class="archive-drawer-footer"> <div class="archive-tags"> <span class="archive-tag">apk</span> <span class="archive-tag">ghidra</span> <span class="archive-tag">malware-analysis</span> <span class="archive-tag">malware-research</span> </div> <a href="https://github.com/tiuphun/gr2" class="archive-repo-btn" target="_blank" rel="noopener">GitHub ↗</a> </div> </div> </article> <article class="archive-item" data-category="CAPSTONE"> <div class="archive-row" role="button" tabindex="0" aria-expanded="false"> <div class="archive-date">1970</div> <div class="archive-title-wrap"> <span class="archive-title">Online Rubik's Cube Game — Network Programming Project</span> <span class="archive-cat-tag">CAPSTONE</span> </div> <span class="archive-toggle" aria-hidden="true">▸</span> </div> <div class="archive-drawer"> <div class="archive-meta"> <div> <span class="archive-meta-label">Affiliation:</span> IT4062E Network Programming Course, Hanoi University of Science and Technology (HUST)</div> <div> <span class="archive-meta-label">Focus:</span> C · Socket Programming · Multiplayer Game Server</div> </div> <ul class="archive-bullets"> <li>Implements a server for an online Rubik's Cube game that accepts client connections and exchanges JSON messages.</li> <li>Models player, room, cube-state, and game-session operations, with database queries and OpenSSL/JSON libraries.</li> </ul> <div class="archive-drawer-footer"> <div class="archive-tags"> <span class="archive-tag">C</span> <span class="archive-tag">socket-programming</span> </div> <a href="https://github.com/tiuphun/rubik" class="archive-repo-btn" target="_blank" rel="noopener">GitHub ↗</a> </div> </div> </article> <article class="archive-item" data-category="CAPSTONE"> <div class="archive-row" role="button" tabindex="0" aria-expanded="false"> <div class="archive-date">1970</div> <div class="archive-title-wrap"> <span class="archive-title">SmarTerra IoT Smart Terrarium Server</span> <span class="archive-cat-tag">CAPSTONE</span> </div> <span class="archive-toggle" aria-hidden="true">▸</span> </div> <div class="archive-drawer"> <div class="archive-meta"> <div> <span class="archive-meta-label">Affiliation:</span> Hanoi University of Science and Technology (HUST), IoT Course</div> <div> <span class="archive-meta-label">Focus:</span> IoT · MQTT · REST API · Smart Terrarium</div> </div> <ul class="archive-bullets"> <li>Implements a Node.js and Express REST API for terrarium sensor readings, actuator commands, and circuit keep-alive status.</li> <li>Uses MQTT topics for temperature, humidity, and moisture data and for fan, pump, and keep-alive messages.</li> </ul> <div class="archive-drawer-footer"> <div class="archive-tags"> <span class="archive-tag">JavaScript</span> <span class="archive-tag">express</span> <span class="archive-tag">mongodb-atlas</span> <span class="archive-tag">mqtt</span> <span class="archive-tag">nodejs</span> <span class="archive-tag">smart-garden</span> </div> <a href="https://github.com/tiuphun/smarterra" class="archive-repo-btn" target="_blank" rel="noopener">GitHub ↗</a> </div> </div> </article> <article class="archive-item" data-category="CTF"> <div class="archive-row" role="button" tabindex="0" aria-expanded="false"> <div class="archive-date">1970</div> <div class="archive-title-wrap"> <span class="archive-title">APCERT 2024 Exercise Challenge Files and Write-up</span> <span class="archive-cat-tag">CTF</span> </div> <span class="archive-toggle" aria-hidden="true">▸</span> </div> <div class="archive-drawer"> <div class="archive-meta"> <div> <span class="archive-meta-label">Affiliation:</span> APCERT 2024 exercise; VNCERT/CC</div> <div> <span class="archive-meta-label">Focus:</span> Cybersecurity Exercise · APT Response · Challenge Write-up</div> </div> <ul class="archive-bullets"> <li>Collects files attached to inject challenges from the APCERT 2024 exercise, themed “APT Group Attack Response: Where is Wally”.</li> <li>Links to the author's write-ups for injects 01–03, documenting challenge analysis from the international exercise.</li> </ul> <div class="archive-drawer-footer"> <div class="archive-tags"> <span class="archive-tag">ctf-writeups</span> <span class="archive-tag">forensics</span> <span class="archive-tag">reverse-engineering</span> </div> <a href="https://github.com/tiuphun/apcert2024" class="archive-repo-btn" target="_blank" rel="noopener">GitHub ↗</a> </div> </div> </article> <article class="archive-item" data-category="CTF"> <div class="archive-row" role="button" tabindex="0" aria-expanded="false"> <div class="archive-date">1970</div> <div class="archive-title-wrap"> <span class="archive-title">Root-Me Web-Server Challenge Training</span> <span class="archive-cat-tag">CTF</span> </div> <span class="archive-toggle" aria-hidden="true">▸</span> </div> <div class="archive-drawer"> <div class="archive-meta"> <div> <span class="archive-meta-label">Affiliation:</span> NCSC-VN training, Phase 4</div> <div> <span class="archive-meta-label">Focus:</span> Web Security · Root-Me Challenges · Security Training</div> </div> <ul class="archive-bullets"> <li>Repository describes automated tooling for Root-Me web-server challenges as part of Phase 4 of NCSC-VN training.</li> <li>Focuses on challenge-based web-security practice; the README does not provide further technical walkthrough details.</li> </ul> <div class="archive-drawer-footer"> <div class="archive-tags"> <span class="archive-tag">HTML</span> </div> <a href="https://github.com/tiuphun/rootme" class="archive-repo-btn" target="_blank" rel="noopener">GitHub ↗</a> </div> </div> </article> <article class="archive-item" data-category="CAPSTONE"> <div class="archive-row" role="button" tabindex="0" aria-expanded="false"> <div class="archive-date">1970</div> <div class="archive-title-wrap"> <span class="archive-title">Arduino Sensor Telemetry — Graduation Research 1</span> <span class="archive-cat-tag">CAPSTONE</span> </div> <span class="archive-toggle" aria-hidden="true">▸</span> </div> <div class="archive-drawer"> <div class="archive-meta"> <div> <span class="archive-meta-label">Affiliation:</span> Department of Computer Engineering, Hanoi University of Science and Technology (HUST)</div> <div> <span class="archive-meta-label">Focus:</span> Arduino · Embedded Systems · MQTT</div> </div> <ul class="archive-bullets"> <li>Builds Arduino Uno sensor-publishing code to send readings to a public MQTT broker.</li> <li>Includes a Python subscriber that retrieves sensor data remotely, alongside project documentation and a report.</li> </ul> <div class="archive-drawer-footer"> <div class="archive-tags"> <span class="archive-tag">C++</span> </div> <a href="https://github.com/tiuphun/gr1" class="archive-repo-btn" target="_blank" rel="noopener">GitHub ↗</a> </div> </div> </article> </div> <script>
+  (function () {
+    const items = Array.from(document.querySelectorAll(".archive-item"));
+    const filterButtons = Array.from(document.querySelectorAll(".filter-pill"));
+    const expandAllBtn = document.getElementById("toggle-expand-all");
+    let allExpanded = false;
+
+    items.forEach((item) => {
+      const row = item.querySelector(".archive-row");
+      const toggle = () => {
+        const isOpen = item.classList.toggle("open");
+        row.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      };
+      row.addEventListener("click", toggle);
+      row.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          toggle();
+        }
       });
-      group.style.display = visibleCount > 0 ? "" : "none";
     });
-  });
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const target = btn.dataset.filter;
+        items.forEach((item) => {
+          const match = target === "ALL" || item.dataset.category === target;
+          item.style.display = match ? "" : "none";
+        });
+      });
+    });
+
+    expandAllBtn.addEventListener("click", () => {
+      allExpanded = !allExpanded;
+      items.forEach((item) => {
+        if (item.style.display !== "none") {
+          item.classList.toggle("open", allExpanded);
+          item.querySelector(".archive-row").setAttribute("aria-expanded", allExpanded ? "true" : "false");
+        }
+      });
+      expandAllBtn.textContent = allExpanded ? "Collapse All" : "Expand All";
+    });
+  })();
 </script> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Tieu-Phuong Nguyen. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
@@ -151,7 +282,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "Projects",
-          description: "Open-source tools, Internet measurement pipelines, and academic engineering projects.",
+          description: "Research prototypes, Internet measurement tools, CTF writeups, and academic capstone projects.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -179,59 +310,59 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! <img class="emoji" title=":sparkles:" alt=":sparkles:" src="https://github.githubassets.com/images/icons/emoji/unicode/2728.png" height="20" width="20"> <img class="emoji" title=":smile:" alt=":smile:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f604.png" height="20" width="20">',
           description: "",
-          section: "News",},{id: "projects-apcert-2024-international-incident-response-drill",
-          title: 'APCERT 2024 International Incident Response Drill',
-          description: "Forensic artifacts, Indicators of Compromise (IoC) triage notes, and attack-path analysis from the APCERT 2024 international exercise ('APT Group Attack Response: Where is Wally').",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/apcert2024/";
-            },},{id: "projects-bgpmon-border-gateway-protocol-route-monitoring-pipeline",
-          title: 'BGPMon: Border Gateway Protocol Route Monitoring Pipeline',
-          description: "Automated Border Gateway Protocol (BGP) telemetry collector and path-change parser designed to track prefix announcements, AS-path transitions, and routing anomalies.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/bgpmon/";
-            },},{id: "projects-geo-ip-ip-geolocation-accuracy-amp-infrastructure-mapping",
-          title: 'Geo-IP: IP Geolocation Accuracy &amp; Infrastructure Mapping',
-          description: "Cross-validation toolkit comparing commercial IP geolocation databases against active network measurements and WHOIS/AS records to evaluate physical infrastructure placement accuracy.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/geo-ip/";
-            },},{id: "projects-arduino-amp-mqtt-sensor-project-graduation-research-1-gr1",
-          title: 'Arduino &amp; MQTT Sensor Project — Graduation Research 1 (GR1)',
-          description: "Graduation Research 1 project learning Arduino and embedded systems by publishing sensor readings to an MQTT broker and subscribing to retrieve them remotely.",
+          section: "News",},{id: "projects-arduino-sensor-telemetry-graduation-research-1",
+          title: 'Arduino Sensor Telemetry — Graduation Research 1',
+          description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/gr1/";
-            },},{id: "projects-android-malware-analysis-graduation-research-2-gr2",
-          title: 'Android Malware Analysis — Graduation Research 2 (GR2)',
-          description: "Graduation Research 2 at HUST focused on static analysis of Android APKs to identify malicious behavior, using tools including Androguard, JADX, APKTool, and Ghidra.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/gr2/";
-            },},{id: "projects-taiwan-commercial-isp-interconnection-study-hinet-seednet-amp-tfn",
-          title: 'Taiwan Commercial ISP Interconnection Study (HiNet, Seednet &amp; TFN)',
-          description: "Comparative AS-level routing and interconnection analysis across Taiwan's three major commercial providers—HiNet (Chunghwa Telecom), Seednet, and Taiwan Fixed Network (TFN)—to assess backbone resilience.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/hinet-seednet-tfn/";
-            },},{id: "projects-root-me-security-amp-ctf-challenge-writeups",
-          title: 'Root-Me Security &amp; CTF Challenge Writeups',
-          description: "Structured writeups, exploit scripts, and methodology notes covering web application vulnerabilities, network protocol analysis, and offensive security challenges on Root-Me.",
+            },},{id: "projects-root-me-web-server-challenge-training",
+          title: 'Root-Me Web-Server Challenge Training',
+          description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/rootme/";
-            },},{id: "projects-online-rubik-39-s-cube-game-network-programming-project",
-          title: 'Online Rubik&#39;s Cube Game — Network Programming Project',
-          description: "C++ network-programming project implementing an online multiplayer Rubik's Cube game, with a server that handles client connections, JSON messages, rooms, players, and game sessions.",
+            },},{id: "projects-apcert-2024-exercise-challenge-files-and-write-up",
+          title: 'APCERT 2024 Exercise Challenge Files and Write-up',
+          description: "",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/rubik/";
+              window.location.href = "/projects/apcert2024/";
             },},{id: "projects-smarterra-iot-smart-terrarium-server",
-          title: 'SmarTerra — IoT Smart Terrarium Server',
-          description: "Node.js and Express REST API for an IoT smart terrarium, handling MQTT sensor readings for temperature, humidity, and moisture, plus fan and pump commands.",
+          title: 'SmarTerra IoT Smart Terrarium Server',
+          description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/smarterra/";
-            },},{id: "projects-twaren-backbone-topology-amp-peering-analysis",
-          title: 'TWAREN Backbone Topology &amp; Peering Analysis',
-          description: "Empirical measurement and topology mapping of the Taiwan Advanced Research and Education Network (TWAREN), examining academic backbone connectivity and domestic/international peering paths.",
+            },},{id: "projects-online-rubik-39-s-cube-game-network-programming-project",
+          title: 'Online Rubik&#39;s Cube Game — Network Programming Project',
+          description: "",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/rubik/";
+            },},{id: "projects-android-malware-analysis-graduation-research-2",
+          title: 'Android Malware Analysis — Graduation Research 2',
+          description: "",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/gr2/";
+            },},{id: "projects-bgpmon-taiwan-bgp-routing-and-measurement-toolkit",
+          title: 'BGPMon: Taiwan BGP Routing and Measurement Toolkit',
+          description: "",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/bgpmon/";
+            },},{id: "projects-twaren-network-topology-mapping",
+          title: 'TWAREN Network Topology Mapping',
+          description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/twaren/";
-            },},{id: "projects-vn-as-topo-vietnam-autonomous-system-topology-mapper",
-          title: 'VN-AS-Topo: Vietnam Autonomous System Topology Mapper',
-          description: "BGP routing data collection and graph-analysis pipeline mapping domestic Autonomous System (AS) interconnections, transit dependencies, and VNIX peering dynamics in Vietnam.",
+            },},{id: "projects-traceroute-topology-mapping-of-taiwan-39-s-major-isps",
+          title: 'Traceroute Topology Mapping of Taiwan&#39;s Major ISPs',
+          description: "",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/hinet-seednet-tfn/";
+            },},{id: "projects-taiwan-router-ip-geolocation-and-mapping",
+          title: 'Taiwan Router IP Geolocation and Mapping',
+          description: "",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/geo-ip/";
+            },},{id: "projects-vn-as-topo-mapping-vietnam-39-s-autonomous-system-topology",
+          title: 'VN-AS-Topo: Mapping Vietnam&#39;s Autonomous System Topology',
+          description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/vn-as-topo/";
             },},{id: "teachings-data-science-fundamentals",
