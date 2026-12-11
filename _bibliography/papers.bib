@@ -1,19 +1,28 @@
-@inproceedings{nguyen2026vietnamtopology,
-  title     = {Vietnam's {AS}-Level Internet Topology: A {BGP} Analysis of Interconnection and {VNIX}'s Role},
+@inproceedings{nguyen2026vnas,
+  abbr      = {SOICT},
+  title     = {Vietnam's AS-Level Internet Topology: A BGP Analysis of Interconnection and VNIX's Role},
   author    = {Nguyen, Tieu-Phuong and Truong, Dieu-Linh},
   booktitle = {15th International Symposium on Information and Communication Technology (SOICT 2026)},
   publisher = {Springer Nature},
   year      = {2026},
-  abstract  = {This paper analyzes Vietnam's AS-level Internet topology using BGP routing data, examining domestic interconnection and peering dynamics and the role of VNIX in national routing.},
   note      = {Accepted},
-  selected  = {true}
+  selected  = {true},
+  abstract  = {As the Internet becomes critical national infrastructure, understanding its underlying topological structure is a fundamental prerequisite for evaluating network resilience and cybersecurity. Empirical mapping allows researchers to objectively assess the digital backbone, bridging the visibility gap caused by commercial and geographic obfuscation. This paper presents the first comprehensive Autonomous System (AS) level topology of Vietnam’s Internet. By integrating global BGP routing dumps from Route Views, CAIDA relational datasets, and PeeringDB infrastructure records, we extract a core graph of 529 active ASNs and 987 domestic inter-AS relationships. Topological analysis reveals a heavily centralized, disassortative hub-and-spoke architecture. We identify that four major telecommunications providers (FPT, Viettel, VNPT, and CMC Telecom) dominate the ecosystem, with 92.2% of BGP-observed domestic relationships classified as provider-to-customer (p2c) transit routes. Furthermore, our control-plane analysis empirically evaluates the state-operated Vietnam Internet Exchange (VNIX). Corroborating recent regional modernization reports, we verify that VNIX represents a strict lower bound of 2.03% of domestic peering links, exposing a profound structural paradox in the national routing strategy. Ultimately, this study releases an open-source dataset of Vietnamese AS relationships to serve as a foundational substrate for future regional connectivity and routing infrastructure research.},
+  pdf       = {vn-as-topo-paper.pdf},
+  slides    = {vn-as-topo-slides.pdf},
+  website   = {/research/vn-as-topo/}
 }
 
-@unpublished{nguyen2025taiwaninfrastructure,
-  title       = {Taiwan's Digital Sovereignty: Charting the Physical and Logical Foundations of its Cyberspace -- A Foundational Study of Taiwan's Critical Internet Infrastructure},
-  author      = {Nguyen, Tieu-Phuong},
-  institution = {Computer Information Security Laboratory, National Chung Cheng University},
+@techreport{nguyen2025taiwan,
+  abbr        = {CCU CISLab},
+  title       = {Taiwan's Digital Sovereignty: Charting the Physical and Logical Foundations of its Cyberspace — A Foundational Study of Taiwan's Critical Internet Infrastructure},
+  author      = {Nguyen, Tieu-Phuong and Nguyen, Van-Linh},
+  institution = {Computer Information Security Laboratory (CISLab), National Chung Cheng University},
+  address     = {Chiayi, Taiwan},
   year        = {2025},
-  abstract    = {This foundational study examines Taiwan's critical Internet infrastructure across physical and logical layers, including submarine cable landing dependencies, Internet Exchange Points, and Autonomous System routing paths, to evaluate backbone resilience.},
-  note        = {Research conducted through the Taiwan Education Experience Program under the advisement of Assoc. Prof. Van-Linh Nguyen}
+  month       = {nov},
+  selected    = {false},
+  abstract    = {This study investigates Taiwan’s national digital network infrastructure through a topology mapping and geolocation framework. Despite the strategic importance of such infrastructures, academic research remains limited due to the sensitivity and restricted nature of relevant data. The objective is to identify the core routers forming the backbone of Taiwan’s Internet, determine their IP addresses, and geolocate them with probabilistic confidence. The research integrates open-source intelligence (OSINT) with traceroute-based topology discovery and IP geolocation analysis. Publicly available routing data, Internet registries, and network measurement tools were employed to infer the structural connections and spatial distribution of critical components. Over 560 unique IP addresses belonging to major Taiwanese ISPs and Internet services were identified through custom traceroute measurements targeting both domestic and global domains. By varying network providers, timing, and measurement vantage points, this work provides insights into Taiwan’s BGP routing behavior and the structural evolution of its Internet topology. The study demonstrates the feasibility and academic value of open-source network mapping for national-scale analysis and advocates for continued collaboration and data transparency to strengthen resilience against evolving cybersecurity challenges.},
+  pdf         = {taiwan-cyberspace-paper.pdf},
+  website     = {/research/taiwan-cyberspace/}
 }
