@@ -234,7 +234,15 @@ nav_order: 3
   {% for project in sorted_projects %}
     <article class="archive-item" data-category="{{ project.category | upcase }}">
       <div class="archive-row" role="button" tabindex="0" aria-expanded="false">
-        <div class="archive-date">{{ project.date_display | default: project.date | date: "%Y" }}</div>
+        <div class="archive-date">
+          {%- if project.date_display -%}
+            {{ project.date_display }}
+          {%- elsif project.year -%}
+            {{ project.year }}
+          {%- else -%}
+            {{ project.date | date: "%Y" }}
+          {%- endif -%}
+        </div>
         <div class="archive-title-wrap">
           <span class="archive-title">{{ project.title }}</span>
           <span class="archive-cat-tag">{{ project.category }}</span>

@@ -311,11 +311,6 @@ description: Curriculum vitae of Tieu-Phuong Nguyen.
     font-weight: 650;
   }
 
-  .academic-cv .cv-contact-list dt::after,
-  .academic-cv .cv-row dt::after {
-    content: ':';
-  }
-
   .academic-cv .cv-contact-list dd,
   .academic-cv .cv-row dd {
     margin: 0;
