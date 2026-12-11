@@ -475,7 +475,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "Projects",
-          description: "Research projects in Internet routing and critical infrastructure.",
+          description: "Open-source tools, Internet measurement pipelines, and academic engineering projects.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -503,16 +503,61 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! <img class="emoji" title=":sparkles:" alt=":sparkles:" src="https://github.githubassets.com/images/icons/emoji/unicode/2728.png" height="20" width="20"> <img class="emoji" title=":smile:" alt=":smile:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f604.png" height="20" width="20">',
           description: "",
-          section: "News",},{id: "projects-vn-as-topo-vietnam-autonomous-system-topology-mapper",
-          title: 'VN-AS-Topo (Vietnam Autonomous System Topology Mapper)',
-          description: "BGP-based analysis and mapping of Vietnam's AS-level Internet topology.",
+          section: "News",},{id: "projects-apcert-2024-international-incident-response-drill",
+          title: 'APCERT 2024 International Incident Response Drill',
+          description: "Forensic artifacts, Indicators of Compromise (IoC) triage notes, and attack-path analysis from the APCERT 2024 international exercise ('APT Group Attack Response: Where is Wally').",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/1_vn-as-topo/";
-            },},{id: "projects-taiwan-39-s-digital-sovereignty-amp-critical-internet-infrastructure-ccu-cislab",
-          title: 'Taiwan&#39;s Digital Sovereignty &amp; Critical Internet Infrastructure (CCU CISLab)',
-          description: "A foundational study of the physical and logical foundations of Taiwan's cyberspace.",
+              window.location.href = "/projects/apcert2024/";
+            },},{id: "projects-bgpmon-border-gateway-protocol-route-monitoring-pipeline",
+          title: 'BGPMon: Border Gateway Protocol Route Monitoring Pipeline',
+          description: "Automated Border Gateway Protocol (BGP) telemetry collector and path-change parser designed to track prefix announcements, AS-path transitions, and routing anomalies.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2-taiwan-critical-infrastructure/";
+              window.location.href = "/projects/bgpmon/";
+            },},{id: "projects-geo-ip-ip-geolocation-accuracy-amp-infrastructure-mapping",
+          title: 'Geo-IP: IP Geolocation Accuracy &amp; Infrastructure Mapping',
+          description: "Cross-validation toolkit comparing commercial IP geolocation databases against active network measurements and WHOIS/AS records to evaluate physical infrastructure placement accuracy.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/geo-ip/";
+            },},{id: "projects-arduino-amp-mqtt-sensor-project-graduation-research-1-gr1",
+          title: 'Arduino &amp; MQTT Sensor Project — Graduation Research 1 (GR1)',
+          description: "Graduation Research 1 project learning Arduino and embedded systems by publishing sensor readings to an MQTT broker and subscribing to retrieve them remotely.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/gr1/";
+            },},{id: "projects-android-malware-analysis-graduation-research-2-gr2",
+          title: 'Android Malware Analysis — Graduation Research 2 (GR2)',
+          description: "Graduation Research 2 at HUST focused on static analysis of Android APKs to identify malicious behavior, using tools including Androguard, JADX, APKTool, and Ghidra.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/gr2/";
+            },},{id: "projects-taiwan-commercial-isp-interconnection-study-hinet-seednet-amp-tfn",
+          title: 'Taiwan Commercial ISP Interconnection Study (HiNet, Seednet &amp; TFN)',
+          description: "Comparative AS-level routing and interconnection analysis across Taiwan's three major commercial providers—HiNet (Chunghwa Telecom), Seednet, and Taiwan Fixed Network (TFN)—to assess backbone resilience.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/hinet-seednet-tfn/";
+            },},{id: "projects-root-me-security-amp-ctf-challenge-writeups",
+          title: 'Root-Me Security &amp; CTF Challenge Writeups',
+          description: "Structured writeups, exploit scripts, and methodology notes covering web application vulnerabilities, network protocol analysis, and offensive security challenges on Root-Me.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/rootme/";
+            },},{id: "projects-online-rubik-39-s-cube-game-network-programming-project",
+          title: 'Online Rubik&#39;s Cube Game — Network Programming Project',
+          description: "C++ network-programming project implementing an online multiplayer Rubik's Cube game, with a server that handles client connections, JSON messages, rooms, players, and game sessions.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/rubik/";
+            },},{id: "projects-smarterra-iot-smart-terrarium-server",
+          title: 'SmarTerra — IoT Smart Terrarium Server',
+          description: "Node.js and Express REST API for an IoT smart terrarium, handling MQTT sensor readings for temperature, humidity, and moisture, plus fan and pump commands.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/smarterra/";
+            },},{id: "projects-twaren-backbone-topology-amp-peering-analysis",
+          title: 'TWAREN Backbone Topology &amp; Peering Analysis',
+          description: "Empirical measurement and topology mapping of the Taiwan Advanced Research and Education Network (TWAREN), examining academic backbone connectivity and domestic/international peering paths.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/twaren/";
+            },},{id: "projects-vn-as-topo-vietnam-autonomous-system-topology-mapper",
+          title: 'VN-AS-Topo: Vietnam Autonomous System Topology Mapper',
+          description: "BGP routing data collection and graph-analysis pipeline mapping domestic Autonomous System (AS) interconnections, transit dependencies, and VNIX peering dynamics in Vietnam.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/vn-as-topo/";
             },},{id: "teachings-data-science-fundamentals",
           title: 'Data Science Fundamentals',
           description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
