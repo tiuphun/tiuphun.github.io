@@ -1,10 +1,15 @@
 ---
-layout: page
 title: "Online Rubik's Cube Game — Network Programming Project"
-badge: "Algorithms"
-category: "Academic Capstones & Software Engineering"
-importance: 11
-description: "C++ network-programming project implementing an online multiplayer Rubik's Cube game, with a server that handles client connections, JSON messages, rooms, players, and game sessions."
+date: "2024-11-14"
+date_display: "2024"
+category: "CAPSTONE"
+affiliation: "IT4062E Network Programming Course, Hanoi University of Science and Technology (HUST)"
+focus: "C · Socket Programming · Multiplayer Game Server"
 github: "https://github.com/tiuphun/rubik"
-has_details: false
+highlights:
+  - "Implements a server for an online Rubik's Cube game that accepts client connections and exchanges JSON messages."
+  - "Models player, room, cube-state, and game-session operations, with database queries and OpenSSL/JSON libraries."
+tags:
+  - C
+  - socket-programming
 ---

@@ -1,10 +1,17 @@
 ---
-layout: page
-title: "BGPMon: Border Gateway Protocol Route Monitoring Pipeline"
-badge: "BGP Monitor"
-category: "Internet Routing & Infrastructure Measurements"
-importance: 4
-description: "Automated Border Gateway Protocol (BGP) telemetry collector and path-change parser designed to track prefix announcements, AS-path transitions, and routing anomalies."
+title: "BGPMon: Taiwan BGP Routing and Measurement Toolkit"
+date: "2025-09-12"
+date_display: "2025"
+category: "RESEARCH"
+affiliation: "CISLab, National Chung Cheng University (CCU); TEEP Intern, Fall 2025"
+focus: "BGP · RouteViews · AS Relationships · Traceroute"
 github: "https://github.com/tiuphun/bgpmon"
-has_details: false
+highlights:
+  - "Processes RouteViews BGP RIB data to extract Taiwan AS paths, prefixes, and next-hop IPs for network measurements."
+  - "Builds prioritized traceroute target lists and includes scripts for AS relationship analysis, geolocation, and topology visualization."
+tags:
+  - Python
+  - routeviews
+  - taiwan-bgp
+  - traceroute
 ---

@@ -1,10 +1,14 @@
 ---
-layout: page
-title: "VN-AS-Topo: Vietnam Autonomous System Topology Mapper"
-badge: "BGP / AS"
-category: "Internet Routing & Infrastructure Measurements"
-importance: 1
-description: "BGP routing data collection and graph-analysis pipeline mapping domestic Autonomous System (AS) interconnections, transit dependencies, and VNIX peering dynamics in Vietnam."
+title: "VN-AS-Topo: Mapping Vietnam's Autonomous System Topology"
+date: "2026-03-20"
+date_display: "2026"
+category: "RESEARCH"
+affiliation: "School of Information and Communication Technology (SoICT), Hanoi University of Science and Technology (HUST)"
+focus: "Internet Routing · BGP Analysis · AS-Level Topology"
 github: "https://github.com/tiuphun/VN-AS-Topo"
-has_details: false
+highlights:
+  - "Combines APNIC, CAIDA, PeeringDB, VNIX, and RouteViews data to map Vietnamese ASNs and interconnection relationships."
+  - "Sanitizes BGP paths, classifies provider-customer and peer links, and analyzes the resulting topology with NetworkX."
+tags:
+  - Python
 ---

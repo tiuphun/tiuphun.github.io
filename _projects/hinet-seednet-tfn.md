@@ -1,10 +1,16 @@
 ---
-layout: page
-title: "Taiwan Commercial ISP Interconnection Study (HiNet, Seednet & TFN)"
-badge: "AS Routing"
-category: "Internet Routing & Infrastructure Measurements"
-importance: 3
-description: "Comparative AS-level routing and interconnection analysis across Taiwan's three major commercial providers—HiNet (Chunghwa Telecom), Seednet, and Taiwan Fixed Network (TFN)—to assess backbone resilience."
+title: "Traceroute Topology Mapping of Taiwan's Major ISPs"
+date: "2025-10-13"
+date_display: "2025"
+category: "RESEARCH"
+affiliation: "CISLab, National Chung Cheng University (CCU)"
+focus: "Network Measurement · Traceroute · Taiwan ISP Topology"
 github: "https://github.com/tiuphun/hinet-seednet-tfn"
-has_details: false
+highlights:
+  - "Maps HiNet, SEEDnet, and Taiwan Fixed Network using traceroute targets across government, financial, education, and other sectors."
+  - "Compares ICMP and TCP paths from multiple vantage points and analyzes AS paths, peering, load balancing, and topology."
+tags:
+  - Python
+  - taiwan
+  - topology-mapping
 ---

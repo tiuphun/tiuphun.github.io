@@ -1,10 +1,16 @@
 ---
-layout: page
-title: "Geo-IP: IP Geolocation Accuracy & Infrastructure Mapping"
-badge: "Measurement"
-category: "Internet Routing & Infrastructure Measurements"
-importance: 5
-description: "Cross-validation toolkit comparing commercial IP geolocation databases against active network measurements and WHOIS/AS records to evaluate physical infrastructure placement accuracy."
+title: "Taiwan Router IP Geolocation and Mapping"
+date: "2025-10-22"
+date_display: "2025"
+category: "RESEARCH"
+affiliation: "CISLab, National Chung Cheng University (CCU); TEEP Intern, Fall 2025"
+focus: "IP Geolocation · DNS Analysis · Infrastructure Mapping"
 github: "https://github.com/tiuphun/geo-ip"
-has_details: false
+highlights:
+  - "Uses the MaxMind GeoLite2 City database and reverse-DNS hostname hints to estimate locations for Taiwan router IP addresses."
+  - "Calculates confidence scores and exports location data, coordinates, and accuracy details to CSV for visualization."
+tags:
+  - Python
+  - ip-geolocation
+  - maxmind-geoip2
 ---

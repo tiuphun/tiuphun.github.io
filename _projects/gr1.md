@@ -1,10 +1,14 @@
 ---
-layout: page
-title: "Arduino & MQTT Sensor Project — Graduation Research 1 (GR1)"
-badge: "HUST GR1"
-category: "Academic Capstones & Software Engineering"
-importance: 9
-description: "Graduation Research 1 project learning Arduino and embedded systems by publishing sensor readings to an MQTT broker and subscribing to retrieve them remotely."
+title: "Arduino Sensor Telemetry — Graduation Research 1"
+date: "2023-10-13"
+date_display: "2023"
+category: "CAPSTONE"
+affiliation: "Department of Computer Engineering, Hanoi University of Science and Technology (HUST)"
+focus: "Arduino · Embedded Systems · MQTT"
 github: "https://github.com/tiuphun/gr1"
-has_details: false
+highlights:
+  - "Builds Arduino Uno sensor-publishing code to send readings to a public MQTT broker."
+  - "Includes a Python subscriber that retrieves sensor data remotely, alongside project documentation and a report."
+tags:
+  - C++
 ---
